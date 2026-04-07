@@ -1,0 +1,79 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<HTML>
+<HEAD>
+<!-- Style -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" rel="stylesheet" />
+
+<!-- Script Prism -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+
+<!-- Plugin copy -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/toolbar/prism-toolbar.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/copy-to-clipboard/prism-copy-to-clipboard.min.js"></script>
+
+<!-- Style du toolbar -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/toolbar/prism-toolbar.min.css" rel="stylesheet" />
+
+
+<link rel="stylesheet" href="../config.css">
+<TITLE></TITLE>
+</HEAD>
+<BODY>
+<div class="bandeau">
+    <a href="../index.html" class="imagebandeau">
+        <img src="../images/Logo_Centrale_Lyon_Rouge.png" alt="">
+    </a>
+
+    <a class="bouton" href="../index.html">Accueil</a> 
+    <a class="bouton" href="presentation.html">Présentation</a>
+    <a class="bouton" href="methodologie.html">Méthodologie</a>
+    <a class="bouton" href="veille.html">Veille Technologique</a>
+    <a class="bouton" href="source.html">Sources</a>
+    
+</div>
+<ol class="toc-list" role="list"></ol>
+<hr>
+
+<div id="bibliographie">
+  <h2>Références & Sources</h2>
+  <ul id="ref-list"></ul>
+</div>
+
+<script>
+fetch('../references.json')
+.then(res => res.json())
+.then(data => {
+    const list = document.getElementById('ref-list');
+    data.forEach(item => {
+        const li = document.createElement('li');
+        li.innerHTML = `
+            <strong>${item.titre}</strong> 
+            <span class="ref-badge">${item.type}</span><br>
+            <em>Auteur : ${item.auteur}</em><br>
+            <p>${item.resume}</p>
+            <a href="${item.url}" target="_blank">${item.url}</a>
+        `;
+        list.appendChild(li);
+    });
+});
+</script>
+    
+
+    
+    <footer class="footer">
+        <div class="imagebandeau" href=""><img src="../images/Logo_Centrale_Lyon_Rouge.png" alt=""></div>
+        <div class="cours"><div class="textefooter">Projet réalisé dans le cadre du cours</div><div class="textefooter">MSO_INFO_3_4 - NTIC</div></div>
+        <div class="eleves">
+            <div class="textefooter">Projet réalisé par</div>
+            <div class="textefooter">Mathieu LONDICHE</div>
+        </div>
+        <div class="tuteur">
+            <div class="textefooter">Projet encadré par</div>
+            <div class="textefooter">Claire Rigaud</div></div>
+    </footer>
+    <script src="../config.js"></script>
+</BODY>
+</HTML>
+

@@ -31,7 +31,7 @@
     align-items: center;
     justify-content: space-between;
     background-color: #fff;
-    padding: 10px 20px;
+    padding: 40px 20px;
     box-sizing: border-box;
 }
 
@@ -41,7 +41,7 @@
 
 .bouton {
     text-decoration: none;
-    margin: 0 10px;
+    margin: 10px 10px;
     color: black;
     font-weight: bold;
 }
@@ -274,6 +274,77 @@ h3 {
     gap: 20px; /* Espace entre les boutons */
     margin-right: auto; /* Pousse l'image vers la droite */
 }
+/* Layout bloc texte + images côte à côte */
+.enhanced-bloc {
+    display: flex;
+    flex-wrap: wrap;
+    background: #f0f4f8;
+    border-left: 6px solid var(--rouge-principal);
+    padding: 25px 30px;
+    margin: 30px 0;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.enhanced-bloc:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.bloc-content {
+    flex: 1 1 55%;
+    padding-right: 20px;
+}
+
+.bloc-content h3 {
+    color: var(--rouge-principal);
+    font-size: 1.9rem;
+    margin-bottom: 15px;
+}
+
+.bloc-content p {
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.bloc-images {
+    flex: 1 1 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.responsive-img {
+    display: block;
+    margin: 0 auto;
+    width: 50%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+/* Responsive pour mobile : empilement */
+@media (max-width: 768px) {
+    .enhanced-bloc {
+        flex-direction: column;
+    }
+
+    .bloc-content, .bloc-images {
+        flex: 1 1 100%;
+        padding: 0;
+    }
+
+    .bloc-content p {
+        font-size: 1.1rem;
+    }
+
+    .bloc-content h3 {
+        font-size: 1.5rem;
+    }
+}
 
 .navigation a {
     font-family: 'Archivo', sans-serif;
@@ -341,5 +412,270 @@ img {
 
 .title {
   color:#252525;
+}
+
+/* ========================= */
+/* VEILLE TECHNOLOGIQUE UI */
+/* ========================= */
+
+/* Section principale (tes div générées) */
+.veille-section {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 40px auto;
+    max-width: 1000px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.veille-section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* Blocs internes */
+.bloc {
+    background: #f8f9fb;
+    border-left: 5px solid var(--rouge-principal);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.bloc:hover {
+    background: #f1f3f7;
+}
+
+/* Titres dans les blocs */
+.bloc h3 {
+    margin-top: 0;
+}
+
+/* Listes dans les blocs */
+.bloc ul {
+    padding-left: 20px;
+}
+
+.bloc li {
+    margin-bottom: 8px;
+}
+
+/* ========================= */
+/* AMÉLIORATION TEXTE */
+/* ========================= */
+
+p {
+    max-width: 900px;
+}
+
+li {
+    max-width: 900px;
+}
+
+/* ========================= */
+/* CARTES / FICHES PROJET (pour ta veille après) */
+/* ========================= */
+
+.carte {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.carte:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.carte a {
+    color: var(--rouge-principal);
+    font-weight: bold;
+}
+
+/* ========================= */
+/* SCROLL SMOOTH (propre) */
+/* ========================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ========================= */
+/* BADGES (option stylé) */
+/* ========================= */
+
+.badge {
+    display: inline-block;
+    background: var(--rouge-principal);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    margin-right: 5px;
+}
+
+/* ========================= */
+/* RESPONSIVE AMÉLIORÉ */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 1.2rem;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+        margin-left: 1rem;
+    }
+
+    h3 {
+        font-size: 1.4rem;
+        margin-left: 1.5rem;
+    }
+
+    .content {
+        margin: 0 10px;
+        padding: 0 10px;
+    }
+
+    .veille-section {
+        padding: 20px;
+    }
+}
+
+
+
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================= */
+/* PAGE REFERENCES / ZOTERO */
+/* ========================= */
+
+/* Conteneur principal */
+#bibliographie {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+#bibliographie h2 {
+    color: var(--rouge-principal);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Liste des références */
+#ref-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#ref-list li {
+    background: #f8f9fb;
+    border-left: 5px solid var(--rouge-principal);
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#ref-list li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Titres des références */
+#ref-list li strong {
+    color: #252525;
+    font-size: 1.2rem;
+}
+
+/* Type de source */
+#ref-list li span {
+    font-size: 0.95rem;
+    color: #555;
+    margin-left: 10px;
+}
+
+/* Liens */
+#ref-list li a {
+    color: var(--rouge-principal);
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+#ref-list li a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+/* Badges (type de source) */
+.ref-badge {
+    display: inline-block;
+    background: var(--rouge-principal);
+    color: #fff;
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    margin-left: 10px;
+}
+
+/* Animation apparitions */
+#ref-list li {
+    opacity: 0;
+    transform: translateY(15px);
+    animation: fadeInRef 0.6s forwards;
+}
+
+#ref-list li:nth-child(1) { animation-delay: 0.1s; }
+#ref-list li:nth-child(2) { animation-delay: 0.2s; }
+#ref-list li:nth-child(3) { animation-delay: 0.3s; }
+#ref-list li:nth-child(4) { animation-delay: 0.4s; }
+#ref-list li:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes fadeInRef {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========================= */
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #bibliographie {
+        margin: 20px;
+        padding: 15px;
+    }
+
+    #ref-list li {
+        font-size: 1rem;
+        padding: 12px 15px;
+    }
 }
 

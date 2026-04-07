@@ -1,0 +1,157 @@
+[
+  {
+  "titre": "The Origins of the Internet of Things",
+  "auteur": "Kevin Ashton",
+  "url": "https://www.rfidjournal.com/the-origin-of-iot",
+  "type": "article",
+  "resume": "L'article retrace l'origine des objets connectés, mentionnant le distributeur de Coca-Cola de 1982 comme l'un des premiers objets intelligents capables de transmettre des informations sur son état via un réseau. Kevin Ashton popularise ensuite le terme 'Internet of Things' en 1999."
+},
+{
+    "titre": "Les objets connectés - Faits et chiffres",
+    "auteur": "Statista",
+    "url": "https://fr.statista.com/themes/2972/les-objets-connectes/",
+    "type": "article",
+    "resume": "Statistiques sur les objets connectés montrant que plus d’un milliard d’objets étaient connectés en 2022 dans le monde et que ce nombre inclut une large variété d’appareils tels que montres et écouteurs connectés."
+  },
+  {
+    "titre": "How many devices are connected to the IoT?",
+    "auteur": "SOAX.com (2025)",
+    "url": "https://soax.com/research/internet-of-things-growth",
+    "type": "article",
+    "resume": "Analyse de la croissance mondiale des appareils connectés, estimant qu’il y avait environ 19,8 milliards de dispositifs IoT en 2025 et que ce chiffre pourrait atteindre plus de 40,6 milliards d’ici 2034."
+  },
+  {
+    "titre": "IoT connections worldwide 2034",
+    "auteur": "Statista",
+    "url": "https://www.statista.com/statistics/1183457/iot-number-of-connected-devices-worldwide/",
+    "type": "statistic",
+    "resume": "Projection du nombre d’appareils IoT connectés dans le monde de 2022 à 2034, confirmant la croissance rapide des connexions de dispositifs intelligents."
+  },
+  {
+    "titre": "Les produits connectés devraient-ils avoir une durée de vie plus courte ou plus longue ?",
+    "auteur": "Blog officiel de Kaspersky",
+    "url": "https://www.kaspersky.fr/blog/36c3-connected-products-lifecycle/13593/",
+    "type": "article",
+    "resume": "Le blog explique que les produits connectés, comme les smartphones, reçoivent souvent peu de mises à jour et cessent rapidement d’être supportés, ce qui limite leur durée de vie active."
+  },
+  {
+    "titre": "L’absence d’informations sur la durée de vie des objets connectés inquiète la FTC",
+    "auteur": "Innovations.fr",
+    "url": "https://innovations.fr/labsence-dinformations-sur-la-duree-de-vie-des-objets-connectes-inquiete-la-ftc/",
+    "type": "article",
+    "resume": "Un rapport de la Federal Trade Commission montre qu’une grande majorité des appareils connectés ne précisent pas combien de temps ils recevront des mises à jour logicielles, ce qui affecte leur durée de vie."
+  },
+  {
+    "titre": "Why Smart Appliances Fail Faster Than Traditional Models",
+    "auteur": "Simplyfix Appliance Repair",
+    "url": "https://simplyfix.ca/2025/12/22/why-smart-appliances-fail-faster-than-traditional-models/",
+    "type": "article",
+    "resume": "Les appareils intelligents ont des composants électroniques spécifiques (cartes, capteurs) difficiles à réparer ou remplacer, ce qui raccourcit leur durée de vie par rapport aux appareils traditionnels."
+  },
+  {
+    "titre": "L'obsolescence technique",
+    "auteur": "Halte à l'obsolescence programmée",
+    "url": "https://repairtogether.be/obsolescence-programmee/",
+    "type": "article",
+    "resume": "L’obsolescence technique survient lorsque des composants essentiels deviennent inaccessibles ou introuvables, rendant la réparation complexe et limitant la durée de vie d’un produit."
+  },
+  {
+    "titre": "Déchets d’équipements électriques et électroniques",
+    "auteur": "Organisation mondiale de la santé (WHO)",
+    "url": "https://www.who.int/fr/news-room/fact-sheets/detail/electronic-waste-%28e-waste%29",
+    "type": "fiche institutionnelle",
+    "resume": "En 2019, on estime que seulement 17,4 % des déchets électroniques produits dans le monde ont été collectés et recyclés via des filières officielles, soulignant la faible part de recyclage global."
+  },
+  {
+    "titre": "E‑waste: 5 ways to boost e‑recycling and why it matters",
+    "auteur": "World Economic Forum",
+    "url": "https://www.weforum.org/stories/2024/04/e-waste-recycling-electronics-appliances/",
+    "type": "article",
+    "resume": "L'article note que juste un peu plus de 22 % du volume mondial de déchets électroniques était formellement collecté et recyclé, malgré des matériaux précieux contenus dans ces appareils."
+  },
+  {
+    "titre": "Recycling des appareils électroniques : 5 chiffres clés pour comprendre",
+    "auteur": "Light France",
+    "url": "https://light-france.fr/blogs/on-se-presente/recyclage-des-appareils-electroniques-5-chiffres-cles-pour-comprendre-lurgence",
+    "type": "article",
+    "resume": "En France, environ 113 millions de smartphones sont inutilisés chez les particuliers, mais seulement environ 5 % sont rapportés en point de collecte pour recyclage."
+  },
+  {
+    "titre": "Reconditionnement smartphone : le marché français en 2026",
+    "auteur": "Recy.net",
+    "url": "https://recy.net/reconditionnement-smartphone-marche-francais-2026/",
+    "type": "article",
+    "resume": "En 2025, près de 4,2 millions de smartphones ont été reconditionnés en France, représentant près d’un smartphone vendu sur cinq."
+  },
+  {
+    "titre": "Équipements électroniques et conséquences environnementales",
+    "auteur": "Insee Références",
+    "url": "https://www.insee.fr/fr/statistiques/8616809",
+    "type": "rapport statistique",
+    "resume": "En France, 12 % des appareils détenus sont reconditionnés ou d’occasion, 23 % des appareils retirés sont donné ou revendus, et seulement 8 % sont déposés pour recyclage."
+  },
+  {
+    "titre": "Smartphone Reliability and Repair Statistics",
+    "auteur": "SquareTrade Research",
+    "url": "https://www.squaretrade.com/phone-repair-statistics",
+    "type": "rapport",
+    "resume": "Les pannes les plus fréquentes sur smartphone concernent les écrans cassés et les batteries, tandis que les composants internes comme les processeurs restent généralement fonctionnels plus longtemps."
+  },
+  {
+    "titre": "Sony PlayStation 3 used to build supercomputer",
+    "auteur": "BBC News",
+    "url": "https://www.bbc.com/news/technology-11390500",
+    "type": "article",
+    "resume": "L’armée américaine a utilisé plus de 1700 consoles PlayStation 3 pour créer un supercalculateur, démontrant la réutilisation de matériel grand public pour des tâches intensives."
+  },
+  {
+    "titre": "Old Smartphones Are Still Useful",
+    "auteur": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/old-smartphones-reuse",
+    "type": "article",
+    "resume": "Les anciens smartphones peuvent être réutilisés comme capteurs, serveurs ou outils de calcul grâce à leurs composants encore fonctionnels (CPU, capteurs, connectivité)."
+  },
+  {
+    "titre": "Zombitron Project",
+    "auteur": "Zombitron Community",
+    "url": "https://zombitron.org",
+    "type": "site projet",
+    "resume": "Projet visant à transformer de vieux appareils électroniques en réseau de calcul distribué, donnant une seconde vie à des équipements obsolètes."
+  },
+  {
+    "titre": "Barriers to Repair and Reuse of Electronics",
+    "auteur": "European Environmental Bureau",
+    "url": "https://eeb.org/library/barriers-to-repair-and-reuse/",
+    "type": "rapport",
+    "resume": "Le rapport identifie les principaux obstacles à la réparation et à la réutilisation des appareils électroniques : manque de documentation, verrouillage logiciel, pièces propriétaires et incompatibilités techniques."
+  },
+  {
+    "titre": "Electronic Waste and the Right to Repair",
+    "auteur": "United Nations University",
+    "url": "https://unu.edu/publications/articles/e-waste-and-right-to-repair.html",
+    "type": "article",
+    "resume": "Explique comment les restrictions logicielles et matérielles limitent la réutilisation des appareils électroniques et contribuent à l’augmentation des déchets électroniques."
+  },
+  {
+    "titre": "Hacking, DIY and Maker Culture",
+    "auteur": "MIT Press",
+    "url": "https://mitpress.mit.edu/books/hackers-makers",
+    "type": "livre",
+    "resume": "Analyse l’émergence de la culture hacker et maker dans les années 1980-1990 et son influence sur la réutilisation créative du matériel technologique."
+  },
+  {
+    "titre": "Circuit Bending: Build Your Own Alien Instruments",
+    "auteur": "Reed Ghazala",
+    "url": "https://www.goodreads.com/book/show/652180.Circuit_Bending",
+    "type": "livre",
+    "resume": "Ouvrage fondateur du circuit bending, une pratique artistique consistant à détourner des appareils électroniques pour créer des instruments expérimentaux."
+  },
+  {
+    "titre": "When Smart Devices Stop Working",
+    "auteur": "Consumer Reports",
+    "url": "https://www.consumerreports.org/electronics/smart-devices-stop-working/",
+    "type": "article",
+    "resume": "Montre que de nombreux objets connectés deviennent inutilisables lorsque les services en ligne associés sont arrêtés, malgré un matériel encore fonctionnel."
+  }
+
+]
