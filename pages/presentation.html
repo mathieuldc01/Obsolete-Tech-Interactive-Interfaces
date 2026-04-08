@@ -31,6 +31,8 @@
     <a class="bouton" href="methodologie.html">Méthodologie</a>
     <a class="bouton" href="veille.html">Veille Technologique</a>
     <a class="bouton" href="source.html">Sources</a>
+    <a class="bouton" href="script.html">Code python</a>
+
 </div>
 <ol class="toc-list" role="list"></ol>
 <hr>
@@ -38,29 +40,24 @@
 
 <div style="
     position: relative;
-    width: 100%;
-    max-width: 1215px;
-    margin: 0 auto;
-    padding-top: 57.6%; /* 16:9 */
-    border-radius: 12px;
-    border : 4px solid black;
-    margin-bottom : 110px;
-
+    width: 80%;
+    margin: 0 auto 110px auto;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
 ">
     <iframe 
         src="https://docs.google.com/presentation/d/1vwiqAz8QKn6SebifOSreR2wlxterJsCX/embed?start=false&loop=false"
         style="
             position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
+            top: -30px;           /* dépassement vertical pour grignotage */
+            left: -2px;          /* dépassement horizontal pour grignotage */
+            width: calc(100% + 4px);  /* dépassement horizontal */
+            height: calc(100% + 95px); /* dépassement vertical */
             border: 0;
         "
         allowfullscreen>
     </iframe>
 </div>
-
 
 <footer class="footer">
         <div class="imagebandeau" href=""><img src="../images/Logo_Centrale_Lyon_Rouge.png" alt=""></div>
